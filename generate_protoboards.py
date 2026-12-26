@@ -21,8 +21,8 @@ tht50sq = THTPads(pad_size=1.0, drill=0.6, pitch=1.27, pad_shape="square");
 manhattan = Manhattan();
 
 conn125 = THTPads(drill=0.6, pad_size=1.0, pitch=1.25);
-conn250 = THTPads(drill=1.0, pad_size=1.6, pitch=2.00);
-conn200 = THTPads(drill=1.2, pad_size=2.0, pitch=2.50);
+conn200 = THTPads(drill=1.0, pad_size=1.6, pitch=2.00);
+conn250 = THTPads(drill=1.2, pad_size=2.0, pitch=2.50);
 conn350 = THTPads(drill=1.6, pad_size=2.8, pitch=3.50);
 conn396 = THTPads(drill=1.6, pad_size=2.8, pitch=3.96);
 
